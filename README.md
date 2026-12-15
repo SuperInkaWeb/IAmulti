@@ -1,6 +1,6 @@
 ﻿# AI Router Compare
 
-App web para consultar y comparar modelos de IA gratuitos (modo Individual con fallback + modo Comparación de hasta 3 modelos).
+App web para consultar y comparar modelos de IA gratuitos, modo Individual con fallback + modo Comparación de hasta 3 modelos.
 
 ## Stack
 - Frontend: React + Vite + TypeScript (Vercel)
@@ -23,4 +23,4 @@ App web para consultar y comparar modelos de IA gratuitos (modo Individual con f
 - Las API keys de IA van solo en backend (Render / `.env` local).
 
 ## Estado
-En desarrollo (Etapa 1). Ver `PLAN_SCRUM_KANBAN.md`.
+Terminado
