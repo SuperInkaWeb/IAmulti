@@ -293,7 +293,7 @@ export default function App() {
                   </div>
                 )
               ))}
-              {busy && <div style={{display:"flex", gap:10, alignItems:"center", color:"var(--muted)", padding:"8px 2px"}}><Loader2 size={16} className="animate-spin" color="var(--accent)"/> <span>Consultando modelos... (Render free puede tardar 2-3 min si estaba dormido)</span></div>}
+              {busy && <div style={{display:"flex", gap:10, alignItems:"center", color:"var(--muted)", padding:"8px 2px"}}><Loader2 size={16} className="animate-spin" color="var(--accent)"/> <span>Consultando modelos... (Espera un momento, el servidor está despertando)</span></div>}
               <div ref={bottomRef} />
             </div>
           </main>
